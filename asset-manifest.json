@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hw-react-12-hooks/static/css/main.e6c13ad2.css",
+    "main.js": "/hw-react-12-hooks/static/js/main.900f0a57.js",
+    "static/js/453.c926cfc5.chunk.js": "/hw-react-12-hooks/static/js/453.c926cfc5.chunk.js",
+    "index.html": "/hw-react-12-hooks/index.html",
+    "main.e6c13ad2.css.map": "/hw-react-12-hooks/static/css/main.e6c13ad2.css.map",
+    "main.900f0a57.js.map": "/hw-react-12-hooks/static/js/main.900f0a57.js.map",
+    "453.c926cfc5.chunk.js.map": "/hw-react-12-hooks/static/js/453.c926cfc5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.900f0a57.js"
+  ]
+}
